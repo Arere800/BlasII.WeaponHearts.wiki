@@ -2,7 +2,7 @@
 
 The mod places a figure behind every prie dieu. Everything about it is in `Modding/data/Weapon Hearts/_PrieDieu/`.
 
-<!-- IMAGEN: captura del reclinatorio con la figura (images/prie-dieu-figure.png) -->
+![Prie dieu figure](https://raw.githubusercontent.com/Arere800/BlasII.WeaponHearts/main/images/prie-dieu-figure.png)
 
 ## Files
 
